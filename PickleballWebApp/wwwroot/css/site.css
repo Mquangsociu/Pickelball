@@ -18,14 +18,104 @@ html {
 }
 
 body {
-  margin-bottom: 60px;
+    margin-bottom: 60px;
+    background-color: #f8f9fa;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+.top-bar {
+    background-color: #f8f9fa;
+    padding: 5px 0;
+    font-size: 0.9em;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar .social-icons {
+    margin-left: auto;
+}
+
+.top-bar .social-icons a {
+    margin-left: 10px;
+    color: #333;
+}
+
+.navbar {
+    background-color: #004c6d !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: white;
+}
+
+.hero-section {
+    position: relative;
+    height: 60vh;
+    background-image: url('../images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero-content h1, .hero-content h2 {
+    margin: 0;
+    font-weight: bold;
+}
+
+.hero-content h1 {
+    font-size: 2.5em;
+}
+
+.hero-content h2 {
+    font-size: clamp(1.1rem, 2.2vw, 2em);
+    margin-bottom: 20px;
+    white-space: nowrap;
+}
+
+.hero-content p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.hero-content .btn:not(:last-child) {
+    margin-right: 10px;
+}
+
+.hero-content .btn-primary {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+
+.hero-content .btn-secondary {
+    background-color: transparent;
+    border-color: white;
+    color: white;
+}
+
+.footer {
+    background-color: #343a40;
+    color: white;
 }

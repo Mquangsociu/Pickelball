@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TuVanNguoiDungPickleball")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+61534da5c13225b624f3664104b11911af0066ec")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+418907f75db254833942c965352d08e71cc3e963")]
 [assembly: System.Reflection.AssemblyProductAttribute("TuVanNguoiDungPickleball")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TuVanNguoiDungPickleball")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

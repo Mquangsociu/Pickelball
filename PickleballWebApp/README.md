@@ -1,9 +1,20 @@
 # Pickleball Web App
 
-This is an ASP.NET Core web application that provides pickleball training exercises.
+ASP.NET Core Razor Pages web application for pickleball training exercises and techniques.
 
-## How to run
+## Requirements
 
-1. Open the project in Visual Studio Code.
-2. Open the terminal and run `dotnet watch run`.
-3. The application will be available at https://localhost:5001.
+- .NET SDK **10** (this project targets `net10.0`).
+
+## Run
+
+From the repo root:
+
+```bash
+dotnet watch run --project PickleballWebApp
+```
+
+Open:
+
+- https://localhost:7119
+- or http://localhost:5215

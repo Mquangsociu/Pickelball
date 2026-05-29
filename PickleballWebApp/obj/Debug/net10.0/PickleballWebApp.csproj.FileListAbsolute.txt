@@ -28,7 +28,6 @@ D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\TuVanNguoiDungPickleball.MvcApp
 D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\PickleballWebApp.sourcelink.json
 D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\scopedcss\bundle\TuVanNguoiDungPickleball.styles.css
 D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\scopedcss\projectbundle\TuVanNguoiDungPickleball.bundle.scp.css
-D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\compressed\ee27dn3qwl-{0}-b9sayid5wm-b9sayid5wm.gz
 D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\compressed\uizih6h4jk-{0}-61n19gt1b8-61n19gt1b8.gz
 D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\compressed\e7sdtcvzb0-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\compressed\4tnjqbkny0-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -96,3 +95,4 @@ D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\TuVanNguoiDungPickleball.dll
 D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\refint\TuVanNguoiDungPickleball.dll
 D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\TuVanNguoiDungPickleball.pdb
 D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\ref\TuVanNguoiDungPickleball.dll
+D:\Pickelball\PickleballWebApp\obj\Debug\net10.0\compressed\ee27dn3qwl-{0}-xkjxuophpn-xkjxuophpn.gz

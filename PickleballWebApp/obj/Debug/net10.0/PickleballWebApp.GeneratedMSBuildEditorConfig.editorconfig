@@ -42,12 +42,64 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW4uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/Pickelball/PickleballWebApp/Pages/MotionCompare.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTW90aW9uQ29tcGFyZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/Pickelball/PickleballWebApp/Pages/Shared/Components/LoginStatus/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXENvbXBvbmVudHNcTG9naW5TdGF0dXNcRGVmYXVsdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/Pickelball/PickleballWebApp/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/Backhand.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xCYWNraGFuZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/BlockShot.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xCbG9ja1Nob3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/Dink.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xEaW5rLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/Drive.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xEcml2ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/DropShot.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xEcm9wU2hvdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/ErneShot.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xFcm5lU2hvdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/Forehand.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xGb3JlaGFuZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/Lob.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xMb2IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/Return.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xSZXR1cm4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/Serve.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xTZXJ2ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/Smash.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xTbWFzaC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Pickelball/PickleballWebApp/Pages/Techniques/Volley.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVjaG5pcXVlc1xWb2xsZXkuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/Pickelball/PickleballWebApp/Pages/_ViewImports.cshtml]
